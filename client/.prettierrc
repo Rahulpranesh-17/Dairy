@@ -1,0 +1,17 @@
+{
+  "singleQuote": true,
+  "semi": false,
+  "printWidth": 120,
+  "tabWidth": 2,
+  "trailingComma": "none",
+  "bracketSpacing": true,
+  "arrowParens": "avoid",
+  "endOfLine": "auto",
+  "useTabs": false,
+  "tailwindFunctions": ["clsx", "twMerge"],
+  "singleAttributePerLine": true,
+  "bracketSameLine": true,
+  "jsxSingleQuote": true,
+  "rangeStart": 0,
+  "plugins": ["prettier-plugin-tailwindcss"]
+}
